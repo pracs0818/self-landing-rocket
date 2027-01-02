@@ -144,6 +144,9 @@ def mpc_controller(state):
 
     return u.value[0, 0] + MASS * GRAVITY
 
+def mpc(state, target_state):
+    return mpc_controller(state)
+
 
 if __name__ == "__main__":
 
